@@ -1,4 +1,4 @@
-# SomeIdxa
+# Deployo
 
 We're building tools and solutions to solve general engineering problems, simplify development, and make technology more accessible.
 
